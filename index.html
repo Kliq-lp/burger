@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMBER — Smash Burger House</title>
+<meta name="description" content="Smashed to order, stacked by hand. A burger experience, scroll by scroll.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="logo" href="#">EMBER</a>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#build">Build yours</a>
+    <a href="#how">How it works</a>
+  </nav>
+  <a class="btn-linha" href="tel:+15550101234">Order</a>
+</header>
+
+<!-- Scroll experience: the burger on the right changes with every scroll -->
+<section class="historia" id="historia">
+  <div class="palco" id="palco">
+    <p class="marca-palco">EMBER <span>· smash burger house · Austin, TX</span></p>
+
+    <div class="palavra-fundo" id="palavraFundo">CLASSIC</div>
+
+    <div class="produto" id="produto">
+      <img class="foto" id="fotoClassico" src="classico.webp" alt="The Classic cheeseburger">
+      <img class="foto" id="fotoBacon" src="bacon.webp" alt="Bacon cheeseburger">
+      <img class="foto" id="fotoSmash" src="smash.webp" alt="Double smash burger">
+      <img class="foto" id="fotoFrango" src="frango.webp" alt="Crispy chicken burger">
+      <div class="brilho"></div>
+    </div>
+
+    <div class="textos">
+      <div class="texto" data-texto="0">
+        <p class="rotulo">01 · the classic</p>
+        <h1>smashed<br><em>to order</em></h1>
+        <p class="apoio">Aged beef, melted cheddar, house sauce — pressed on a screaming-hot griddle the second you order.</p>
+        <p class="preco-final">$14</p>
+        <p class="role">scroll to taste <span>↓</span></p>
+      </div>
+      <div class="texto" data-texto="1">
+        <p class="rotulo">02 · the bacon</p>
+        <h1>smoke &amp;<br><em>crunch</em></h1>
+        <p class="apoio">Thick-cut bacon candied in brown sugar, layered over double cheddar.</p>
+        <p class="preco-final">$17</p>
+      </div>
+      <div class="texto" data-texto="2">
+        <p class="rotulo">03 · the double smash</p>
+        <h1>two patties,<br><em>zero mercy</em></h1>
+        <ul class="ingredientes">
+          <li>Double smashed beef</li>
+          <li>American cheese</li>
+          <li>Pickles</li>
+          <li>Secret ember sauce</li>
+          <li>Toasted brioche</li>
+        </ul>
+        <p class="preco-final">$18</p>
+      </div>
+      <div class="texto" data-texto="3">
+        <p class="rotulo">04 · the crispy chicken</p>
+        <h1>golden &amp;<br><em>honeyed</em></h1>
+        <p class="apoio">Buttermilk-fried chicken, hot honey drizzle and cool slaw in every bite.</p>
+        <p class="preco-final">$15</p>
+      </div>
+      <div class="texto texto-final" data-texto="4">
+        <p class="rotulo">05 · your turn</p>
+        <h1>hungry<br><em>yet?</em></h1>
+        <p class="apoio">Order ahead and skip the line. Hot, smashed and ready in 10 minutes.</p>
+        <div class="ctas">
+          <a class="btn" href="tel:+15550101234">Call to order</a>
+          <a class="btn-linha grande" href="#menu">See the menu</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pontos" id="pontos"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+</section>
+
+<section class="secao" id="menu">
+  <p class="kicker">the menu</p>
+  <h2 class="titulo-secao">house favorites</h2>
+  <div class="lista-sabores" id="listaSabores"></div>
+  <p class="obs">All burgers served with rosemary fries · gluten-free bun available · prices in USD</p>
+</section>
+
+<section class="secao" id="build">
+  <p class="kicker">your way</p>
+  <h2 class="titulo-secao">build your burger</h2>
+  <p class="secao-sub">Pick the bun, the patty and the extras — your order comes out ready to text us.</p>
+  <div class="monte-grade">
+    <div>
+      <h3 class="monte-rotulo">bun</h3>
+      <div class="chips" data-grupo="bun">
+        <button class="chip ativo" data-valor="Brioche">Brioche</button>
+        <button class="chip" data-valor="Potato">Potato</button>
+        <button class="chip" data-valor="Gluten-free">Gluten-free</button>
+        <button class="chip" data-valor="Lettuce wrap">Lettuce wrap</button>
+      </div>
+      <h3 class="monte-rotulo">patty</h3>
+      <div class="chips" data-grupo="patty">
+        <button class="chip ativo" data-valor="Single smash">Single smash</button>
+        <button class="chip" data-valor="Double smash">Double smash</button>
+        <button class="chip" data-valor="Crispy chicken">Crispy chicken</button>
+        <button class="chip" data-valor="Veggie">Veggie</button>
+      </div>
+      <h3 class="monte-rotulo">extra</h3>
+      <div class="chips" data-grupo="extra">
+        <button class="chip ativo" data-valor="Candied bacon">Candied bacon</button>
+        <button class="chip" data-valor="Fried egg">Fried egg</button>
+        <button class="chip" data-valor="Caramelized onions">Caramelized onions</button>
+        <button class="chip" data-valor="Extra cheese">Extra cheese</button>
+      </div>
+      <h3 class="monte-rotulo">how many</h3>
+      <div class="qtd">
+        <button id="qtdMenos" aria-label="Less">−</button>
+        <strong id="qtdValor">1</strong>
+        <button id="qtdMais" aria-label="More">+</button>
+      </div>
+    </div>
+    <aside class="resumo">
+      <p class="kicker">your burger</p>
+      <p class="resumo-texto" id="resumoTexto"></p>
+      <p class="resumo-preco" id="resumoPreco"></p>
+      <a class="btn" id="btnMonte" href="#" >Text this order</a>
+      <p class="resumo-obs">Illustrative template pricing.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="secao" id="how">
+  <p class="kicker">no fuss</p>
+  <h2 class="titulo-secao">how it works</h2>
+  <div class="passos">
+    <div class="passo"><span>i</span><h3>choose</h3><p>A house favorite or your own build, right here on the page.</p></div>
+    <div class="passo"><span>ii</span><h3>call or text</h3><p>Your order arrives pre-filled. We fire the griddle right away.</p></div>
+    <div class="passo"><span>iii</span><h3>pick up hot</h3><p>Ready in 10 minutes in downtown Austin, or delivered to your door.</p></div>
+  </div>
+  <div class="depoimentos">
+    <blockquote>“The double smash is criminal. Crispy edges, molten cheese, zero notes.”<cite>Maya R. — Downtown</cite></blockquote>
+    <blockquote>“Candied bacon on a burger should be illegal. I order it every Friday.”<cite>Jordan T. — South Congress</cite></blockquote>
+    <blockquote>“Built mine with a fried egg and caramelized onions. Best decision of my week.”<cite>Alex P. — Hyde Park</cite></blockquote>
+  </div>
+</section>
+
+<section class="secao" id="faq">
+  <p class="kicker">questions</p>
+  <h2 class="titulo-secao">frequently asked</h2>
+  <div class="faq">
+    <details><summary>Do you deliver?</summary><p>Yes, within 5 miles of downtown Austin. Delivery fee is confirmed when you order.</p></details>
+    <details><summary>Any vegetarian options?</summary><p>Our veggie patty is house-made with black beans, mushrooms and smoked paprika.</p></details>
+    <details><summary>Can I order for a group?</summary><p>Absolutely — orders of 10+ burgers get 15% off with a day's notice.</p></details>
+    <details><summary>What are your hours?</summary><p>Open daily, 11am to 11pm. Kitchen closes at 10:30pm.</p></details>
+  </div>
+</section>
+
+<footer>
+  <p class="logo">EMBER</p>
+  <p>123 Example St — Austin, TX · open daily 11am–11pm</p>
+  <p><a href="tel:+15550101234">+1 (555) 010-1234</a> · @ember.example</p>
+  <p class="rodape-obs">Landing page template — replace name, prices, address and phone with real details.</p>
+</footer>
+
+<a class="zap" href="tel:+15550101234" aria-label="Call to order">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
