@@ -136,3 +136,36 @@ footer p{margin-top:12px;color:var(--creme2);font-weight:600}
   .texto{position:relative;opacity:1!important;margin-top:50px}
   .palavra-fundo,.pontos{display:none}
 }
+
+/* ===== v2: página que flui, sem travar no início ===== */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;
+  gap:4vw;padding:110px 6vw 70px;overflow:hidden;
+  background:radial-gradient(ellipse 85% 60% at 68% 42%,#2e1c12 0%,var(--fundo) 72%)}
+.hero-texto h1{font-family:var(--serif);font-weight:300;font-size:clamp(3rem,8vw,6.4rem);line-height:1.02}
+.hero-texto h1 em{font-style:italic;color:var(--dourado)}
+.hero-texto .apoio{margin:22px 0 0;max-width:46ch}
+.hero-foto img{width:100%;height:min(76svh,720px);object-fit:cover;border-radius:999px 999px 36px 36px;
+  box-shadow:0 60px 110px rgba(0,0,0,.65)}
+.hero .role{position:absolute;left:6vw;bottom:26px}
+.variedade{padding:110px 6vw 30px;max-width:1280px;margin:0 auto;text-align:center}
+.variedade .titulo-secao em{font-style:italic;color:var(--dourado)}
+.burger{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;text-align:left;padding:70px 0}
+.burger.invertido .burger-foto{order:2}
+.burger-foto img{width:100%;height:min(68svh,620px);object-fit:cover;border-radius:999px 999px 36px 36px;
+  box-shadow:0 50px 90px rgba(0,0,0,.6)}
+.burger-texto h3{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.05;margin:14px 0 18px}
+.burger-texto h3 em{font-style:italic;color:var(--dourado)}
+.burger-texto p{color:var(--suave);font-size:1.08rem;line-height:1.7;max-width:44ch}
+.pedir{display:inline-block;margin-top:24px;color:var(--dourado);letter-spacing:.22em;text-transform:uppercase;
+  font-size:.78rem;font-weight:700;border-bottom:1px solid var(--linha);padding-bottom:6px}
+.revela{opacity:0;transform:translateY(44px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.revela.visivel{opacity:1;transform:none}
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;padding-top:96px;gap:26px}
+  .hero-foto img{height:min(52svh,470px)}
+  .hero .role{position:static;margin-top:6px}
+  .burger{grid-template-columns:1fr;gap:24px;padding:46px 0}
+  .burger.invertido .burger-foto{order:0}
+  .burger-foto img{height:min(50svh,450px)}
+}
+@media (prefers-reduced-motion:reduce){.revela{opacity:1;transform:none;transition:none}}

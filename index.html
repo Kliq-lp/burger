@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EMBER — Smash Burger House</title>
-<meta name="description" content="Smashed to order, stacked by hand. A burger experience, scroll by scroll.">
+<meta name="description" content="Smashed to order, stacked by hand. Four signatures, one griddle.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -15,80 +15,74 @@
 <header class="topo">
   <a class="logo" href="#">EMBER</a>
   <nav>
-    <a href="#menu">Menu</a>
+    <a href="#variety">Variety</a>
     <a href="#build">Build yours</a>
     <a href="#how">How it works</a>
   </nav>
   <a class="btn-linha" href="tel:+15550101234">Order</a>
 </header>
 
-<!-- Scroll experience: the burger on the right changes with every scroll -->
-<section class="historia" id="historia">
-  <div class="palco" id="palco">
-    <p class="marca-palco">EMBER <span>· smash burger house · Austin, TX</span></p>
-
-    <div class="palavra-fundo" id="palavraFundo">CLASSIC</div>
-
-    <div class="produto" id="produto">
-      <img class="foto" id="fotoClassico" src="classico.webp" alt="The Classic cheeseburger">
-      <img class="foto" id="fotoBacon" src="bacon.webp" alt="Bacon cheeseburger">
-      <img class="foto" id="fotoSmash" src="smash.webp" alt="Double smash burger">
-      <img class="foto" id="fotoFrango" src="frango.webp" alt="Crispy chicken burger">
-      <div class="brilho"></div>
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-texto revela">
+    <p class="rotulo">smash burger house · Austin, TX</p>
+    <h1>smashed<br><em>to order</em></h1>
+    <p class="apoio">Aged beef pressed on a screaming-hot griddle the second you order. Crispy edges, molten cheese, zero shortcuts.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:+15550101234">Call to order</a>
+      <a class="btn-linha grande" href="#variety">See the variety</a>
     </div>
-
-    <div class="textos">
-      <div class="texto" data-texto="0">
-        <p class="rotulo">01 · the classic</p>
-        <h1>smashed<br><em>to order</em></h1>
-        <p class="apoio">Aged beef, melted cheddar, house sauce — pressed on a screaming-hot griddle the second you order.</p>
-        <p class="preco-final">$14</p>
-        <p class="role">scroll to taste <span>↓</span></p>
-      </div>
-      <div class="texto" data-texto="1">
-        <p class="rotulo">02 · the bacon</p>
-        <h1>smoke &amp;<br><em>crunch</em></h1>
-        <p class="apoio">Thick-cut bacon candied in brown sugar, layered over double cheddar.</p>
-        <p class="preco-final">$17</p>
-      </div>
-      <div class="texto" data-texto="2">
-        <p class="rotulo">03 · the double smash</p>
-        <h1>two patties,<br><em>zero mercy</em></h1>
-        <ul class="ingredientes">
-          <li>Double smashed beef</li>
-          <li>American cheese</li>
-          <li>Pickles</li>
-          <li>Secret ember sauce</li>
-          <li>Toasted brioche</li>
-        </ul>
-        <p class="preco-final">$18</p>
-      </div>
-      <div class="texto" data-texto="3">
-        <p class="rotulo">04 · the crispy chicken</p>
-        <h1>golden &amp;<br><em>honeyed</em></h1>
-        <p class="apoio">Buttermilk-fried chicken, hot honey drizzle and cool slaw in every bite.</p>
-        <p class="preco-final">$15</p>
-      </div>
-      <div class="texto texto-final" data-texto="4">
-        <p class="rotulo">05 · your turn</p>
-        <h1>hungry<br><em>yet?</em></h1>
-        <p class="apoio">Order ahead and skip the line. Hot, smashed and ready in 10 minutes.</p>
-        <div class="ctas">
-          <a class="btn" href="tel:+15550101234">Call to order</a>
-          <a class="btn-linha grande" href="#menu">See the menu</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="pontos" id="pontos"><span></span><span></span><span></span><span></span><span></span></div>
   </div>
+  <div class="hero-foto revela">
+    <img src="classico.webp" alt="The Classic cheeseburger">
+  </div>
+  <p class="role">scroll for the variety <span>↓</span></p>
 </section>
 
-<section class="secao" id="menu">
-  <p class="kicker">the menu</p>
-  <h2 class="titulo-secao">house favorites</h2>
-  <div class="lista-sabores" id="listaSabores"></div>
-  <p class="obs">All burgers served with rosemary fries · gluten-free bun available · prices in USD</p>
+<!-- Variety: the page flows, each burger gets its moment -->
+<section class="variedade" id="variety">
+  <p class="kicker">the signatures</p>
+  <h2 class="titulo-secao">four ways<br><em>to fall in love</em></h2>
+
+  <article class="burger">
+    <div class="burger-foto revela"><img src="classico.webp" alt="The Classic cheeseburger"></div>
+    <div class="burger-texto revela">
+      <p class="rotulo">01 · the classic</p>
+      <h3>smashed<br><em>to order</em></h3>
+      <p>Aged beef, melted cheddar and house sauce in a toasted brioche. The one that started it all.</p>
+      <a class="pedir" href="tel:+15550101234">order this one →</a>
+    </div>
+  </article>
+
+  <article class="burger invertido">
+    <div class="burger-foto revela"><img src="bacon.webp" alt="Bacon cheeseburger"></div>
+    <div class="burger-texto revela">
+      <p class="rotulo">02 · the bacon</p>
+      <h3>smoke &amp;<br><em>crunch</em></h3>
+      <p>Thick-cut bacon candied in brown sugar, layered over double cheddar with pickles for the snap.</p>
+      <a class="pedir" href="tel:+15550101234">order this one →</a>
+    </div>
+  </article>
+
+  <article class="burger">
+    <div class="burger-foto revela"><img src="smash.webp" alt="Double smash burger"></div>
+    <div class="burger-texto revela">
+      <p class="rotulo">03 · the double smash</p>
+      <h3>two patties,<br><em>zero mercy</em></h3>
+      <p>Double smashed beef, American cheese and secret ember sauce. Built for serious appetites.</p>
+      <a class="pedir" href="tel:+15550101234">order this one →</a>
+    </div>
+  </article>
+
+  <article class="burger invertido">
+    <div class="burger-foto revela"><img src="frango.webp" alt="Crispy chicken burger"></div>
+    <div class="burger-texto revela">
+      <p class="rotulo">04 · the crispy chicken</p>
+      <h3>golden &amp;<br><em>honeyed</em></h3>
+      <p>Buttermilk-fried chicken with a hot honey drizzle and cool slaw in every bite.</p>
+      <a class="pedir" href="tel:+15550101234">order this one →</a>
+    </div>
+  </article>
 </section>
 
 <section class="secao" id="build">
@@ -128,9 +122,8 @@
     <aside class="resumo">
       <p class="kicker">your burger</p>
       <p class="resumo-texto" id="resumoTexto"></p>
-      <p class="resumo-preco" id="resumoPreco"></p>
-      <a class="btn" id="btnMonte" href="#" >Text this order</a>
-      <p class="resumo-obs">Illustrative template pricing.</p>
+      <a class="btn" id="btnMonte" href="#">Text this order</a>
+      <p class="resumo-obs">We confirm everything with you before firing the griddle.</p>
     </aside>
   </div>
 </section>
@@ -139,7 +132,7 @@
   <p class="kicker">no fuss</p>
   <h2 class="titulo-secao">how it works</h2>
   <div class="passos">
-    <div class="passo"><span>i</span><h3>choose</h3><p>A house favorite or your own build, right here on the page.</p></div>
+    <div class="passo"><span>i</span><h3>choose</h3><p>A signature or your own build, right here on the page.</p></div>
     <div class="passo"><span>ii</span><h3>call or text</h3><p>Your order arrives pre-filled. We fire the griddle right away.</p></div>
     <div class="passo"><span>iii</span><h3>pick up hot</h3><p>Ready in 10 minutes in downtown Austin, or delivered to your door.</p></div>
   </div>
@@ -154,9 +147,9 @@
   <p class="kicker">questions</p>
   <h2 class="titulo-secao">frequently asked</h2>
   <div class="faq">
-    <details><summary>Do you deliver?</summary><p>Yes, within 5 miles of downtown Austin. Delivery fee is confirmed when you order.</p></details>
+    <details><summary>Do you deliver?</summary><p>Yes, within 5 miles of downtown Austin. Delivery details are confirmed when you order.</p></details>
     <details><summary>Any vegetarian options?</summary><p>Our veggie patty is house-made with black beans, mushrooms and smoked paprika.</p></details>
-    <details><summary>Can I order for a group?</summary><p>Absolutely — orders of 10+ burgers get 15% off with a day's notice.</p></details>
+    <details><summary>Can I order for a group?</summary><p>Absolutely — give us a day's notice for orders of 10+ burgers.</p></details>
     <details><summary>What are your hours?</summary><p>Open daily, 11am to 11pm. Kitchen closes at 10:30pm.</p></details>
   </div>
 </section>
@@ -165,7 +158,7 @@
   <p class="logo">EMBER</p>
   <p>123 Example St — Austin, TX · open daily 11am–11pm</p>
   <p><a href="tel:+15550101234">+1 (555) 010-1234</a> · @ember.example</p>
-  <p class="rodape-obs">Landing page template — replace name, prices, address and phone with real details.</p>
+  <p class="rodape-obs">Landing page template — replace name, address and phone with real details.</p>
 </footer>
 
 <a class="zap" href="tel:+15550101234" aria-label="Call to order">
